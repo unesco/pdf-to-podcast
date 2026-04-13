@@ -1,0 +1,18 @@
+{
+  "es-Sofia_voice.wav": {
+    "source": "common_voice_es_42023995.mp3",
+    "client_id": "649bccdd2cf2a38b6a8c95634a53a5eb8cdcc6f74315bf517f8d65759ffd346680fc7d06fb75ef3ce93bc4009edcc267f4faa995e26e898a92ede591817ae9bf",
+    "age": "twenties",
+    "accent": "Espa\u00f1a: Islas Canarias",
+    "score": 22.0,
+    "duration": 7.596
+  },
+  "es-Maria_voice.wav": {
+    "source": "common_voice_es_41996506.mp3",
+    "client_id": "b2aa97a8363598f044e05753545339364f7cf23d58bf5cbbb2273b1b8ec8b57669443793bf49b7e55502d76876108547ae6344b4761ef1272e3c487833db4286",
+    "age": "twenties",
+    "accent": "Espa\u00f1a: Islas Canarias",
+    "score": 22.0,
+    "duration": 6.66
+  }
+}

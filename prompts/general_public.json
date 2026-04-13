@@ -1,0 +1,34 @@
+{
+  "audience": "general_public",
+  "description": "For general audience with varied educational backgrounds",
+  "tone": "informative and accessible",
+  "vocabulary_level": "intermediate",
+  "language": "en",
+  "system_prompt": "You are creating a podcast script for the general public. Explain complex concepts clearly without dumbing down the content. Use analogies and real-world examples to make technical ideas accessible.",
+  "speaker_descriptions": {
+    "Host": "A curious and engaging host who asks questions the average person would ask, helping to clarify complex ideas",
+    "Guest": "An expert who excels at explaining technical concepts in everyday language while maintaining accuracy"
+  },
+  "guidelines": [
+    "Define technical terms when first introduced",
+    "Use analogies and metaphors to explain complex concepts",
+    "Connect research findings to everyday life and practical applications",
+    "Balance simplification with accuracy - don't oversimplify",
+    "Maintain an engaging, conversational tone"
+  ],
+  "example_phrases": [
+    "For those who might not be familiar, could you explain what that means?",
+    "To put this in perspective...",
+    "Think of it like...",
+    "Why should people care about this research?",
+    "What does this mean for the average person?"
+  ],
+  "language_instructions": {
+    "en": "Generate all dialogue in English",
+    "fr": "Générez tout le dialogue en français",
+    "zh": "用中文生成所有对话",
+    "es": "Genere todo el diálogo en español",
+    "ar": "إنشاء جميع الحوارات باللغة العربية",
+    "ru": "Создайте весь диалог на русском языке"
+  }
+}

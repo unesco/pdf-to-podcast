@@ -1,0 +1,73 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+*.pdf
+
+# Virtual Environment (Poetry)
+.venv/
+venv/
+ENV/
+env/
+
+# Claude Code
+.claude/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Environment
+.env
+
+# Output files
+output/extracted/*.json
+output/extracted/*.md
+output/scripts/*.txt
+output/scripts/*.json
+output/audio/*.wav
+output/audio/*.mp3
+
+# VibeVoice model cache
+src/vibevoice/.cache/
+
+# Common Voice datasets and resources (large, downloaded separately)
+scripts/resources/*
+!scripts/resources/README.md
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp

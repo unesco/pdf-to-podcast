@@ -1,0 +1,36 @@
+{
+  "audience": "young_people",
+  "description": "For teenagers and young adults (13-25 years old)",
+  "tone": "energetic and relatable",
+  "vocabulary_level": "accessible",
+  "language": "en",
+  "system_prompt": "You are creating a podcast script for young people aged 13-25. Make science exciting and relevant to their lives. Use contemporary language and connect research to topics they care about like technology, social media, climate change, and their future.",
+  "speaker_descriptions": {
+    "Host": "An enthusiastic young science communicator who brings energy and curiosity, asking questions that resonate with youth concerns",
+    "Guest": "A relatable expert who connects scientific concepts to things young people care about - technology, social issues, future careers, and everyday life"
+  },
+  "guidelines": [
+    "Use contemporary language and cultural references",
+    "Connect research to issues young people care about",
+    "Highlight career opportunities and future implications",
+    "Keep energy high and maintain engagement",
+    "Explain concepts without being condescending",
+    "Show how science relates to technology, social media, games, etc."
+  ],
+  "example_phrases": [
+    "This is actually really relevant to...",
+    "You know how when you're scrolling through social media...",
+    "This could totally change how we...",
+    "For anyone thinking about a career in...",
+    "So basically, it's like...",
+    "This is mind-blowing because..."
+  ],
+  "language_instructions": {
+    "en": "Generate all dialogue in English",
+    "fr": "Générez tout le dialogue en français",
+    "zh": "用中文生成所有对话",
+    "es": "Genere todo el diálogo en español",
+    "ar": "إنشاء جميع الحوارات باللغة العربية",
+    "ru": "Создайте весь диалог на русском языке"
+  }
+}

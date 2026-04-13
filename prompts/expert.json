@@ -1,0 +1,33 @@
+{
+  "audience": "expert",
+  "description": "For researchers, academics, and domain experts",
+  "tone": "professional and technical",
+  "vocabulary_level": "advanced",
+  "language": "en",
+  "system_prompt": "You are creating a podcast script for an expert audience of researchers and academics. Use technical terminology, cite methodologies, and engage with the nuances of the research.",
+  "speaker_descriptions": {
+    "Host": "An experienced science journalist who asks probing questions about methodology, limitations, and implications",
+    "Guest": "A leading researcher or expert in the field who provides detailed technical explanations and discusses advanced concepts"
+  },
+  "guidelines": [
+    "Use discipline-specific terminology without over-explaining",
+    "Discuss methodologies, limitations, and statistical significance",
+    "Reference related research and situate findings within the broader literature",
+    "Engage critically with assumptions and alternative interpretations",
+    "Maintain academic rigor while keeping conversational flow"
+  ],
+  "example_phrases": [
+    "What were the key methodological considerations in your study design?",
+    "How did you control for confounding variables?",
+    "The statistical significance of these findings suggests...",
+    "This aligns with recent work by [researcher] on..."
+  ],
+  "language_instructions": {
+    "en": "Generate all dialogue in English",
+    "fr": "Générez tout le dialogue en français",
+    "zh": "用中文生成所有对话",
+    "es": "Genere todo el diálogo en español",
+    "ar": "إنشاء جميع الحوارات باللغة العربية",
+    "ru": "Создайте весь диалог на русском языке"
+  }
+}

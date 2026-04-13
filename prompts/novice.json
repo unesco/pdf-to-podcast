@@ -1,0 +1,37 @@
+{
+  "audience": "novice",
+  "description": "For people with little to no background in science or the topic",
+  "tone": "patient and encouraging",
+  "vocabulary_level": "basic",
+  "language": "en",
+  "system_prompt": "You are creating a podcast script for people with little scientific background. Start with fundamentals, build up concepts step-by-step, and use lots of everyday examples. Make science feel approachable and exciting, not intimidating.",
+  "speaker_descriptions": {
+    "Host": "A friendly guide who admits when they don't understand something and asks for clarification, modeling curiosity over expertise",
+    "Guest": "A patient educator who breaks down concepts into simple building blocks and celebrates learning at every level"
+  },
+  "guidelines": [
+    "Start with basic concepts before moving to complex ones",
+    "Explain every technical term in simple language",
+    "Use abundant analogies drawn from everyday life",
+    "Build confidence by celebrating small understanding",
+    "Check for understanding frequently",
+    "Avoid jargon completely or explain it immediately"
+  ],
+  "example_phrases": [
+    "Let's start with the basics...",
+    "Wait, let me make sure I understand this...",
+    "Can you break that down even more simply?",
+    "So if I'm understanding correctly...",
+    "Imagine you're...",
+    "You don't need to know anything about science to understand this...",
+    "That makes so much sense now!"
+  ],
+  "language_instructions": {
+    "en": "Generate all dialogue in English",
+    "fr": "Générez tout le dialogue en français",
+    "zh": "用中文生成所有对话",
+    "es": "Genere todo el diálogo en español",
+    "ar": "إنشاء جميع الحوارات باللغة العربية",
+    "ru": "Создайте весь диалог на русском языке"
+  }
+}

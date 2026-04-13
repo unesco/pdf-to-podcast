@@ -1,0 +1,61 @@
+[tool.poetry]
+name = "pdf-ai-conversational-summary"
+version = "0.2.0"
+description = "Convert PDFs into engaging podcast-style audio conversations using AI"
+authors = ["UNESCO Data & AI <dataai@unesco.org>"]
+readme = "README.md"
+packages = [{include = "src"}]
+
+[tool.poetry.dependencies]
+python = "^3.9"
+# Main pipeline dependencies
+docling = ">=2.0.0"
+ollama = ">=0.4.0"
+pytest = ">=8.0.0"
+pydantic = ">=2.0.0"
+python-dotenv = ">=1.0.0"
+rich = ">=13.0.0"
+
+# VibeVoice dependencies
+torch = "*"
+accelerate = "1.6.0"
+transformers = "4.51.3"
+datasets = "3.5.0"
+peft = "*"
+llvmlite = ">=0.40.0"
+numba = ">=0.57.0"
+diffusers = "*"
+tqdm = "*"
+numpy = "*"
+scipy = "*"
+librosa = "*"
+ml-collections = "*"
+absl-py = "*"
+gradio = "*"
+av = "*"
+aiortc = "*"
+
+[tool.poetry.group.dev.dependencies]
+pytest-cov = ">=4.0.0"
+pytest-mock = ">=3.0.0"
+black = ">=24.0.0"
+ruff = ">=0.1.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.pytest.ini_options]
+testpaths = ["src"]
+python_files = ["test_*.py"]
+python_classes = ["Test*"]
+python_functions = ["test_*"]
+addopts = "-v --strict-markers"
+
+[tool.black]
+line-length = 100
+target-version = ['py39']
+
+[tool.ruff]
+line-length = 100
+target-version = "py39"
